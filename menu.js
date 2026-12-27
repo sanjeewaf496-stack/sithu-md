@@ -1,6 +1,7 @@
 function getMenu(name) {
   return `╭━━━〔 *SITHU-MD* 〕━━━┈⊷
 ┃ 👋 Hello *${name || 'User'}*
+┃ 💖 ලස්සන ලමයෝ, ආයුබෝවන්!
 ┃ 🤖 Bot: SITHU-MD
 ┃ ⚡ Status: Online
 ╰━━━━━━━━━━━━━━┈⊷
@@ -21,7 +22,9 @@ function getMenu(name) {
 ┃ ✦ .sticker
 ╰━━━━━━━━━━━━━━┈⊷
 
+ලස්සන ලමයෝ, ඕන Command එකක් ගහන්න 🔥
+
 > *Powered by SITHU-MD* 🔥`;
 }
 
-module.exports = { getMenu };
+export { getMenu };
